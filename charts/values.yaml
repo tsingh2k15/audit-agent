@@ -1,0 +1,26 @@
+image:
+  # Allows overriding with internal private registry
+  registry:
+  repository:
+  tag:
+  pullPolicy: IfNotPresent
+
+# Environment Variables
+env:
+  - name: DEPLOYMENT_ENV
+    value:
+  - name: FIPS_ENABLED
+    value:
+
+# Observability
+datadog:
+  enabled: true
+  tags: []
+
+resources:
+  limits:
+    cpu: 1000m
+    memory: 1Gi
+  requests:
+    cpu: 500m
+    memory: 512Mi

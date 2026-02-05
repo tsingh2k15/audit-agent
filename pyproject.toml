@@ -1,0 +1,26 @@
+[project]
+name = "audit-agent"
+version = "0.1.0"
+description = "Audit Agent enabling human AI collaboration on auditing documents against Regulatory Compliance"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.0.10",
+    "langchain-core>=0.1.0",
+    "dspy-ai>=2.1.0",
+    "pydantic>=2.0.0",
+    "faker>=19.0.0",
+    "ddtrace>=2.0.0",  # Datadog Tracing
+    "ragas>=0.1.0",    # Evaluation Framework, could be multiple along with custom metrics
+    "datasets>=2.14.0",
+    "python-dotenv>=1.0.0",
+    "openai>=1.0.0",   # Underlying LLM provider, could be moultiple as they are configurable
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "mypy"
+]
