@@ -19,8 +19,7 @@ uv sync
 python audit_agent/main.py
 ```
 
-## 3. Containerize and Run Locally
+## 3. Containerize
 ```bash
 docker build -t audit-agent:latest .
-docker run --env-file .env audit-agent:latest
 ```
