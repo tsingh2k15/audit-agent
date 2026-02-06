@@ -1,4 +1,5 @@
 # The Trust Layer - wrapping execution in Datadog traces and spans and tracking custom metrics
+# TODO : this feature is not complete, as it will need connectivity setup to an observability platform like Datadog
 import logging
 import random
 from typing import List, Dict, Any
@@ -74,7 +75,7 @@ class EvaluationService:
 
         try:
             # Execute Evaluation
-            # Uses default OpenAI configuration unless specified otherwise in env vars
+            # Uses default model configuration unless specified otherwise in env vars
             results = evaluate(
                 dataset=dataset,
                 metrics=[faithfulness, answer_relevancy]

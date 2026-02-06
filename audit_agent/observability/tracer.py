@@ -12,7 +12,7 @@ except ImportError:
     DD_AVAILABLE = False
     tracer = None
 
-
+# TODO : this decorator feature is not complete, as it will need connectivity setup to an observability platform like Datadog
 def trace_agent_node(func):
     """
     Decorator to wrap LangGraph nodes with Datadog tracing.

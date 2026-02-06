@@ -22,7 +22,8 @@ class BaseNode(ABC):
         """
         pass
 
-    @trace_agent_node
+    # TODO: uncomment this decorator after connectivity is setup with an observability platform like Datadog
+    # @trace_agent_node
     def __call__(self, state: AgentState) -> Dict[str, Any]:
         """
         Callable interface for LangGraph integration.

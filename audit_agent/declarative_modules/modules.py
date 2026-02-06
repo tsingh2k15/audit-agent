@@ -27,6 +27,10 @@ class ComplianceAnalyzer(dspy.Module):
         # Step 2: Assess using extracted data
         assessment = self.assessor(content=content, entities=extraction.entities)
 
+        # uncomment to see the underlying prompt used for debugging purposes
+        # dspy.inspect_history(n=1)
+
+
         return dspy.Prediction(
             entities=extraction.entities,
             risk_score=assessment.risk_score,
