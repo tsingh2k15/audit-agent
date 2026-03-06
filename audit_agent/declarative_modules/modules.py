@@ -28,7 +28,7 @@ class ComplianceAnalyzer(dspy.Module):
         assessment = self.assessor(content=content, entities=extraction.entities)
 
         # uncomment to see the underlying prompt used for debugging purposes
-        # dspy.inspect_history(n=1)
+        dspy.inspect_history(n=1)
 
 
         return dspy.Prediction(
